@@ -1,4 +1,4 @@
-# SLMFixer
+# SLMFix
 
 *Reinforcement learning for reliable code generation with small language models.*
 
